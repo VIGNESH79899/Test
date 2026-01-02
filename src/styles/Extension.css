@@ -1,0 +1,74 @@
+.extension {
+  background-color: #0b3c6f;
+  padding: 100px 0;
+  display: flex;
+  justify-content: center;
+}
+
+.extension-container {
+  max-width: 1300px;
+  width: 100%;
+  padding: 0 80px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 80px;
+}
+
+.extension-left {
+  max-width: 480px;
+  color: white;
+}
+
+.extension-left h2 {
+  font-size: 44px;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+.extension-left span {
+  position: relative;
+}
+
+.extension-left span::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -6px;
+  width: 100%;
+  height: 8px;
+  background-color: #ffd166;
+  z-index: -1;
+}
+
+.extension-left p {
+  font-size: 16px;
+  line-height: 1.6;
+  color: #dbe9ff;
+  margin-bottom: 30px;
+}
+
+/* BUTTON */
+.extension-btn {
+  background-color: #4da3ff;
+  border: none;
+  padding: 14px 28px;
+  border-radius: 8px;
+  color: white;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.extension-right {
+  flex: 1;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.extension-image {
+  width: 520px;
+  height: 360px;
+  background-color: #cfe5ff;
+  border-radius: 4px;
+}
